@@ -5,6 +5,7 @@
   const clockwiseButton = document.querySelector("#rotate-clockwise");
   const counterclockwiseButton = document.querySelector("#rotate-counterclockwise");
   const angleReadout = document.querySelector("#angle-readout");
+  const scoreReadout = document.querySelector("#score-readout");
   const statusMessage = document.querySelector("#status-message");
   const statusIndicator = document.querySelector(".status-indicator");
   const context = canvas.getContext("2d");
@@ -25,6 +26,8 @@
     width: 0,
     height: 0,
     pixelRatio: 1,
+    score: 0,
+    scored: false,
   };
   const stars = Array.from({ length: 95 }, (_, index) => ({
     x: ((index * 127.1) % 997) / 997,
@@ -243,6 +246,11 @@
     angleReadout.textContent = `${String(state.angle).padStart(3, "0")}°`;
     const difference = Math.abs(((state.angle - targetAngle + 540) % 360) - 180);
     const found = difference <= revealThreshold;
+    if (found && !state.scored) {
+      state.score += 100;
+      state.scored = true;
+    }
+    scoreReadout.textContent = String(state.score).padStart(3, "0");
     statusMessage.textContent = found
       ? "A hidden stress line is shining through."
       : "Rotate the filter to find a hidden glimmer.";
