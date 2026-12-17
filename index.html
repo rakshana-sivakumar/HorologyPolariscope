@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#11131b">
+    <meta name="description" content="A pocketwatch adventure through a world of hidden light and gears.">
+    <title>Polariscope — The Gearbound Watch</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="game.js" defer></script>
+  </head>
+  <body>
+    <main class="game-shell">
+      <header class="game-header">
+        <a class="wordmark" href="#" aria-label="Polariscope home">
+          <span class="wordmark-mark" aria-hidden="true">✦</span>
+          <span>POLARISCOPE</span>
+        </a>
+        <p class="chapter-label">FIELD NOTES <span>·</span> 01</p>
+      </header>
+
+      <section class="game-panel" aria-labelledby="game-title">
+        <div class="game-heading">
+          <div>
+            <p class="eyebrow">THE GEARBOUND WATCH</p>
+            <h1 id="game-title">A glimmer between the gears</h1>
+          </div>
+          <p class="heading-note">A quiet place to begin your journey.</p>
+        </div>
+
+        <div class="canvas-frame">
+          <canvas
+            id="game-canvas"
+            role="img"
+            aria-label="An animated pocketwatch floating in a starry gear world. Rotate the polariscope filter to reveal hidden stress lines."
+          >
+            Your browser does not support HTML canvas. Please use a modern browser to explore the watch.
+          </canvas>
+          <div class="canvas-caption" aria-hidden="true">
+            <span>THE FIRST SPECIMEN</span>
+            <span>NO. 001 &nbsp;·&nbsp; UNCHARTED</span>
+          </div>
+        </div>
+
+        <div class="game-controls">
+          <div class="specimen-status" aria-live="polite">
+            <span class="status-indicator" aria-hidden="true"></span>
+            <span id="status-message">Rotate the filter to find a hidden glimmer.</span>
+          </div>
+          <div class="control-group" aria-label="Polariscope controls">
+            <button class="rotate-button" id="rotate-counterclockwise" type="button" aria-label="Rotate filter counterclockwise">
+              <span aria-hidden="true">↶</span>
+            </button>
+            <span class="angle-readout" id="angle-readout" aria-live="polite">000°</span>
+            <button class="rotate-button" id="rotate-clockwise" type="button" aria-label="Rotate filter clockwise">
+              <span aria-hidden="true">↷</span>
+            </button>
+          </div>
+        </div>
+
+        <p class="keyboard-hint">Use the <kbd>←</kbd> and <kbd>→</kbd> arrow keys to turn the filter</p>
+      </section>
+
+      <footer class="game-footer">
+        <span>A WORLD OF LIGHT, HELD IN TIME</span>
+        <span>FOUNDATION BUILD &nbsp;·&nbsp; 01</span>
+      </footer>
+    </main>
+  </body>
+</html>
