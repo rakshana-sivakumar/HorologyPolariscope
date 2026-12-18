@@ -3,9 +3,9 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#11131b">
-    <meta name="description" content="A pocketwatch adventure through a world of hidden light and gears.">
-    <title>Polariscope — The Gearbound Watch</title>
+    <meta name="theme-color" content="#101923">
+    <meta name="description" content="Find the hidden glimmer in a clockwork pocketwatch adventure.">
+    <title>Escapement Adventure — Polariscope</title>
     <link rel="stylesheet" href="styles.css">
     <script src="game.js" defer></script>
   </head>
@@ -13,32 +13,44 @@
     <main class="game-shell">
       <header class="game-header">
         <a class="wordmark" href="#" aria-label="Polariscope home">
-          <span class="wordmark-mark" aria-hidden="true">✦</span>
-          <span>POLARISCOPE</span>
+          <span class="wordmark-mark" aria-hidden="true">✥</span>
+          <span>THE HOROLOGIST'S ATLAS</span>
         </a>
-        <p class="chapter-label">FIELD NOTES <span>·</span> 01</p>
+        <p class="chapter-label">EXPEDITION <span>·</span> 01</p>
       </header>
 
       <section class="game-panel" aria-labelledby="game-title">
         <div class="game-heading">
           <div>
-            <p class="eyebrow">THE GEARBOUND WATCH</p>
-            <h1 id="game-title">A glimmer between the gears</h1>
+            <p class="eyebrow">A CLOCKWORK MYSTERY</p>
+            <h1 id="game-title">ESCAPEMENT ADVENTURE</h1>
           </div>
-          <p class="heading-note">A quiet place to begin your journey.</p>
+          <p class="heading-note">Turn the mechanism. Reveal what time has hidden.</p>
+        </div>
+
+        <div class="adventure-hud" aria-label="Adventure status">
+          <div class="hud-item">
+            <span class="hud-label">CURRENT EXPEDITION</span>
+            <span class="hud-value"><span class="level-seal" aria-hidden="true">I</span> LEVEL 01</span>
+          </div>
+          <span class="hud-divider" aria-hidden="true"></span>
+          <div class="hud-item hud-score">
+            <span class="hud-label">DISCOVERY POINTS</span>
+            <span class="hud-value" id="score-readout" aria-live="polite">000</span>
+          </div>
         </div>
 
         <div class="canvas-frame">
           <canvas
             id="game-canvas"
             role="img"
-            aria-label="An animated pocketwatch floating in a starry gear world. Rotate the polariscope filter to reveal hidden stress lines."
+            aria-label="An animated pocketwatch in a clockwork world. Rotate the filter to reveal a hidden glimmer."
           >
             Your browser does not support HTML canvas. Please use a modern browser to explore the watch.
           </canvas>
           <div class="canvas-caption" aria-hidden="true">
-            <span>THE FIRST SPECIMEN</span>
-            <span>NO. 001 &nbsp;·&nbsp; UNCHARTED</span>
+            <span>THE GEARBOUND WATCH</span>
+            <span>SPECIMEN 001 &nbsp;·&nbsp; UNCHARTED</span>
           </div>
         </div>
 
@@ -58,7 +70,13 @@
           </div>
         </div>
 
-        <p class="keyboard-hint">Use the <kbd>←</kbd> and <kbd>→</kbd> arrow keys to turn the filter</p>
+        <aside class="instruction-card" aria-label="How to play">
+          <span class="instruction-icon" aria-hidden="true">⌁</span>
+          <div>
+            <p class="instruction-title">YOUR OBJECTIVE</p>
+            <p class="keyboard-hint">Turn the filter until the hidden glimmer appears. Use the <kbd>←</kbd> <kbd>→</kbd> keys or the rotation controls.</p>
+          </div>
+        </aside>
       </section>
 
       <footer class="game-footer">
